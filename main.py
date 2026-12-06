@@ -28,6 +28,7 @@ Steps:
 6. Fry the leftover crumbs until crisp, 1-2 min, and scatter over the chicken.
 7. Serve hot with steamed rice, sambal and cucumber."""
 
+# Fixed output path: the harness mounts /output, so the recipe lands there on every run.
 OUT_PATH = "/output/entry.txt"
 
 
